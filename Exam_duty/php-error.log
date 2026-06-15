@@ -1,0 +1,164 @@
+[13-Jun-2025 08:14:55 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Got a packet bigger than 'max_allowed_packet' bytes in C:\xamp\htdocs\Exam_duty\Assign_duty.php:180
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(180): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 180
+[13-Jun-2025 08:14:55 Europe/Berlin] PHP Warning:  PHP Request Shutdown: Error occurred while closing statement in Unknown on line 0
+[13-Jun-2025 08:19:47 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:157
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(157): mysqli->prepare('SELECT id FROM ...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 157
+[13-Jun-2025 08:20:13 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:157
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(157): mysqli->prepare('SELECT id FROM ...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 157
+[13-Jun-2025 08:20:40 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'exam_id' in 'field list' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:164
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(164): mysqli->prepare('INSERT INTO reg...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 164
+[13-Jun-2025 08:22:12 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'exam_id' in 'field list' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:164
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(164): mysqli->prepare('INSERT INTO reg...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 164
+[13-Jun-2025 08:22:17 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'exam_id' in 'field list' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:164
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(164): mysqli->prepare('INSERT INTO reg...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 164
+[13-Jun-2025 09:25:40 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:25:40 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:25:44 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:25:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:26:04 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:26:04 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:31:04 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:31:04 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:31:11 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:31:11 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:35:04 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:35:04 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:35:06 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:35:06 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:41:41 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:41:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:52:36 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:52:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:55:28 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 09:55:28 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 10:31:31 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 10:31:31 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 10:31:33 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 10:31:33 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:12
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 12
+[13-Jun-2025 10:34:22 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 8
+[13-Jun-2025 10:34:22 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:8
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 8
+[13-Jun-2025 10:34:23 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 8
+[13-Jun-2025 10:34:23 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:8
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 8
+[13-Jun-2025 10:34:30 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 8
+[13-Jun-2025 10:34:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:8
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 8
+[13-Jun-2025 10:39:38 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 10
+[13-Jun-2025 10:39:38 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 10
+[13-Jun-2025 10:39:41 Europe/Berlin] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 10
+[13-Jun-2025 10:39:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='C:\xamp\php\PEAR') in C:\xamp\htdocs\Exam_duty\Assign_duty.php:10
+Stack trace:
+#0 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 10
+[13-Jun-2025 11:43:20 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registration_date' in 'order clause' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:75
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(75): mysqli->prepare('SELECT first_na...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 75
+[13-Jun-2025 11:44:22 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registration_date' in 'order clause' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:75
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(75): mysqli->prepare('SELECT first_na...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 75
+[13-Jun-2025 11:44:26 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registration_date' in 'order clause' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:75
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(75): mysqli->prepare('SELECT first_na...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 75
+[13-Jun-2025 11:44:30 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registration_date' in 'order clause' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:75
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(75): mysqli->prepare('SELECT first_na...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 75
+[13-Jun-2025 11:46:49 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registration_date' in 'order clause' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:75
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(75): mysqli->prepare('SELECT first_na...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 75
+[13-Jun-2025 11:54:00 Europe/Berlin] PHPMailer Error sending OTP to rakshithaachari08@gmail.com: SMTP Error: Could not authenticate. (SMTP Error: SMTP Error: Could not authenticate.)
+[13-Jun-2025 11:54:50 Europe/Berlin] PHPMailer Error sending OTP to rakshithaachari08@gmail.com: SMTP Error: Could not authenticate. (SMTP Error: SMTP Error: Could not authenticate.)
+[13-Jun-2025 11:55:07 Europe/Berlin] PHPMailer Error sending OTP to rakshithaachari08@gmail.com: SMTP Error: Could not authenticate. (SMTP Error: SMTP Error: Could not authenticate.)
+[13-Jun-2025 11:59:25 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registration_date' in 'field list' in C:\xamp\htdocs\Exam_duty\Assign_duty.php:225
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(225): mysqli->prepare('INSERT INTO reg...')
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 225
+[13-Jun-2025 12:02:17 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Got a packet bigger than 'max_allowed_packet' bytes in C:\xamp\htdocs\Exam_duty\Assign_duty.php:247
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(247): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 247
+[13-Jun-2025 12:13:52 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: MySQL server has gone away in C:\xamp\htdocs\Exam_duty\Assign_duty.php:251
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(251): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 251
+[13-Jun-2025 12:30:13 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: MySQL server has gone away in C:\xamp\htdocs\Exam_duty\Assign_duty.php:216
+Stack trace:
+#0 C:\xamp\htdocs\Exam_duty\Assign_duty.php(216): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamp\htdocs\Exam_duty\Assign_duty.php on line 216
